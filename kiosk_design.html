@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pilih Layanan PST - Pelayanan Statistik Terpadu</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-[#111318] dark:text-white min-h-screen flex flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full bg-white/90 dark:bg-[#1a202c]/90 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800 shadow-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+<div class="flex flex-col sm:flex-row sm:items-center gap-0.5 sm:gap-3 text-gray-600 dark:text-gray-300">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+<span class="text-sm font-semibold tracking-wide">Senin, 28 Oktober 2024</span>
+</div>
+<span class="hidden sm:block w-px h-4 bg-gray-300 dark:bg-gray-600"></span>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+<span class="text-sm font-semibold tracking-wide">09:30 WIB</span>
+</div>
+</div>
+<div class="flex items-center gap-2 sm:gap-3">
+<button class="flex items-center gap-2 px-3 sm:px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-200 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[20px] sm:text-[22px]">help</span>
+<span class="hidden sm:inline text-sm font-medium">Bantuan</span>
+</button>
+<button class="flex items-center gap-2 px-3 sm:px-4 py-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-200 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[20px] sm:text-[22px]">translate</span>
+<span class="hidden sm:inline text-sm font-medium">ID</span>
+</button>
+<button class="flex items-center justify-center w-10 h-10 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-200 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[20px] sm:text-[22px]">dark_mode</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow flex flex-col items-center justify-center py-8 sm:py-12 px-4 sm:px-6 lg:px-8 relative z-0">
+<div class="absolute inset-0 -z-10 opacity-40 dark:opacity-10 pointer-events-none" style="background-image: radial-gradient(#135bec 0.5px, transparent 0.5px); background-size: 24px 24px;"></div>
+<div class="w-full max-w-5xl flex flex-col gap-8 sm:gap-12">
+<div class="flex flex-col items-center justify-center gap-6 pb-2">
+<img alt="Logo Badan Pusat Statistik" class="h-20 md:h-24 w-auto drop-shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNjZOqDDHhXnLPxW60gLPd7jK0uim2AC-OTB8vQiUw_q39Y-v4QF4SqWYmbkDliQarEwc6sbnTNkF_Uqm0SoyDVmAcrX0Y87lVw_qVSdSXWsx5mDcDrmSRBQAMgssIBjpkUNGJPi3O9rtolHZ6vRQOx0-Si5_AkV5mr0aBoHg0kmk77-TXvP2jIVIaStoVaIa-VVdb59uwEbkfF98iWzpR0gSRVlATjRjGGczeNDX1lFlkwhVOwDQ3iVZ_ZzX3apPKULL4_fQQv6U"/>
+<h1 class="text-2xl md:text-3xl font-black text-center text-gray-900 dark:text-white uppercase tracking-wide leading-tight">
+                Badan Pusat Statistik<br/>Kabupaten Bungo
+            </h1>
+</div>
+<div class="text-center space-y-4">
+<span class="inline-block py-1.5 px-4 rounded-full bg-primary/10 text-primary text-sm font-bold tracking-wide uppercase">Selamat Datang</span>
+<h2 class="text-4xl md:text-5xl font-black text-gray-900 dark:text-white tracking-tight leading-tight">
+                Pilih Layanan Statistik
+            </h2>
+<p class="text-lg md:text-xl text-gray-500 dark:text-gray-400 max-w-2xl mx-auto">
+                Silakan sentuh salah satu kartu di bawah ini untuk memulai proses layanan mandiri Anda.
+            </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+<div class="group relative flex flex-col p-8 bg-white dark:bg-[#1a202c] rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm hover:shadow-xl hover:border-primary/50 transition-all duration-300 cursor-pointer overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative z-10 flex flex-col h-full items-center text-center gap-6">
+<div class="size-20 rounded-full bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center text-primary group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-[40px]">support_agent</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white group-hover:text-primary transition-colors">Konsultasi Statistik</h3>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed">Konsultasi data, metodologi, dan panduan statistik langsung dengan ahli.</p>
+</div>
+<div class="mt-auto pt-4">
+<span class="text-sm font-bold text-primary flex items-center gap-1 group-hover:gap-2 transition-all">
+                            Mulai <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col p-8 bg-white dark:bg-[#1a202c] rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm hover:shadow-xl hover:border-primary/50 transition-all duration-300 cursor-pointer overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative z-10 flex flex-col h-full items-center text-center gap-6">
+<div class="size-20 rounded-full bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center text-primary group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-[40px]">library_books</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white group-hover:text-primary transition-colors">Informasi Publik</h3>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed">Akses publikasi, tabel statis, berita resmi, dan data umum BPS.</p>
+</div>
+<div class="mt-auto pt-4">
+<span class="text-sm font-bold text-primary flex items-center gap-1 group-hover:gap-2 transition-all">
+                            Mulai <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col p-8 bg-white dark:bg-[#1a202c] rounded-xl border border-gray-200 dark:border-gray-700 shadow-sm hover:shadow-xl hover:border-primary/50 transition-all duration-300 cursor-pointer overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative z-10 flex flex-col h-full items-center text-center gap-6">
+<div class="size-20 rounded-full bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center text-primary group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-[40px]">apps</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-2xl font-bold text-gray-900 dark:text-white group-hover:text-primary transition-colors">Lainnya</h3>
+<p class="text-gray-500 dark:text-gray-400 leading-relaxed">Layanan administrasi, pengaduan, perpustakaan, dan keperluan umum lainnya.</p>
+</div>
+<div class="mt-auto pt-4">
+<span class="text-sm font-bold text-primary flex items-center gap-1 group-hover:gap-2 transition-all">
+                            Mulai <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+
+</body></html>

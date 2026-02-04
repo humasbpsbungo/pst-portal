@@ -1,0 +1,52 @@
+# Netlify Configuration for PST Portal
+# Documentation: https://docs.netlify.com/configure-builds/file-based-configuration/
+
+[build]
+  # Directory where serverless functions are located
+  functions = "netlify/functions"
+  
+  # Directory to publish (output of build command)
+  publish = "dist"
+  
+  # Build command to run
+  command = "npm run build"
+
+[build.environment]
+  # Node.js version for build
+  NODE_VERSION = "18"
+
+# API Proxy - Routes /api/* to serverless functions
+# This keeps API keys secure on the server side
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+# SPA Redirect - Handle client-side routing
+# This ensures React Router works correctly
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Cache static assets for 1 year (immutable)
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Security headers for all pages
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Prevent clickjacking attacks
+    X-Frame-Options = "DENY"
+    
+    # Prevent MIME type sniffing
+    X-Content-Type-Options = "nosniff"
+    
+    # Control referrer information
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    
+    # Restrict browser features
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
